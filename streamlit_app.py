@@ -14,7 +14,7 @@ projects = {
 }
 
 for name, data in projects.items():
-    with st.expander(name):  # Expander para mostrar la descripción al hacer clic
+    with st.expander(name):  # Expander para mostrar la descripción al hacer click
         st.write(data["description"])  # Muestra la descripción del proyecto
         if st.button(f":material/search: Acceder a {name}", key=name):
             st.switch_page(f"pages/{data['file']}.py")
