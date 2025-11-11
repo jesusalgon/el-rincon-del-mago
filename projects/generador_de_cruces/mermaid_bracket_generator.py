@@ -3,7 +3,7 @@ import math
 
 import requests
 
-from src.projects.generador_de_cruces.tournament_seeder import TournamentSeeder
+from projects.generador_de_cruces.tournament_seeder import TournamentSeeder
 
 
 class MermaidBracketVisualizer:

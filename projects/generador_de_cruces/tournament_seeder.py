@@ -2,7 +2,7 @@ import math
 import random
 from typing import List, Dict, Tuple, Literal, Union
 
-from src.projects.generador_de_cruces.utils import Pareja, Competidor
+from projects.generador_de_cruces.utils import Pareja, Competidor
 
 
 class TournamentSeeder:

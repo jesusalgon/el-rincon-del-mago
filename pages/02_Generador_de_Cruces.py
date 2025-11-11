@@ -5,9 +5,9 @@ from logging import getLogger
 import streamlit as st
 import pandas as pd
 
-from src.projects.generador_de_cruces.mermaid_bracket_generator import MermaidBracketVisualizer
-from src.projects.generador_de_cruces.tournament_seeder import TournamentSeeder
-from src.projects.generador_de_cruces.utils import Pareja, Competidor
+from projects.generador_de_cruces.mermaid_bracket_generator import MermaidBracketVisualizer
+from projects.generador_de_cruces.tournament_seeder import TournamentSeeder
+from projects.generador_de_cruces.utils import Pareja, Competidor
 
 logger = getLogger(__name__)
 
